@@ -109,16 +109,6 @@ An AI-assisted career and learning workspace concept built with a modern React a
 - Developing and documenting project work with clear architecture and setup instructions.
 - Supporting peer learning through a student-led AWS community.
 
-## GitHub activity
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=eswarc440-lgtm&show_icons=true&rank_icon=github&include_all_commits=true&hide_border=true&theme=tokyonight" alt="GitHub statistics" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eswarc440-lgtm&layout=compact&langs_count=8&hide_border=true&theme=tokyonight" alt="Most used languages" />
-
-<img width="95%" src="https://streak-stats.demolab.com?user=eswarc440-lgtm&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-
-</div>
 
 ## Connect
 
